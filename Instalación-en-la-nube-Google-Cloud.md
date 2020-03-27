@@ -32,5 +32,18 @@ Subimos e archivo .jar generado de verónica con el siguiente comando para que c
 nohup java -jar /web/server.jar &
 ```
 
+Con el comando grep podemos buscar nuestro poceso corriendo:
+```
+ps -ef | grep java
+```
+Con el comando `kill` matamos el proceso:
+```
+kill -9 {PID del proceso} 
+```
+Con el comando `tail` podemos ver logs:
+```
+tail -f nohup.out
+```
+
 Hay que crear una regla de cortafuegos en la opción de Red de VPC en nuestro proyecto para habilitar el puerto 8080
 
